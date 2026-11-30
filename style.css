@@ -1,0 +1,81 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    margin: 0;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: darkblue;
+    padding: 20px;
+}
+
+/* Navigation Bar */
+nav {
+    text-align: center;
+    background-color: navy;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: green;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 200px;
+}
+
+/* Section Headings */
+h2 {
+    color: green;
+}
+
+/* Paragraphs */
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Form */
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+/* Submit Button */
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+/* Smooth Navigation */
+html {
+    scroll-behavior: smooth;
+}
